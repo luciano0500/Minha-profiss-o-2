@@ -1,11 +1,193 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Técnico em TI | Portfólio Profissional</title>
+    <style>
+        /* Variáveis de Cores - Estilo Tech Dark */
+        :root {
+            --primary-color: #00d4ff;
+            --secondary-color: #0055ff;
+            --bg-dark: #0f172a;
+            --bg-card: #1e293b;
+            --text-light: #f8fafc;
+            --text-gray: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--bg-card), var(--bg-dark));
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            border-left: 4px solid var(--primary-color);
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        /* Grid de Serviços/Habilidades */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+            border: 1px solid #334155;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+        }
+
+        .card h3 {
+            margin-bottom: 0.8rem;
+            color: var(--text-light);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            color: var(--text-gray);
+        }
+
+        li::before {
+            content: "▹ ";
+            color: var(--primary-color);
+        }
+
+        /* Rodapé e Contato */
+        footer {
+            text-align: center;
+            padding: 3rem;
+            background: var(--bg-card);
+            margin-top: 2rem;
+        }
+
+        .btn-contact {
+            display: inline-block;
+            background: var(--primary-color);
+            color: var(--bg-dark);
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+
+        .btn-contact:hover {
+            opacity: 0.8;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
 </head>
 <body>
-    
+
+    <header>
+        <h1>Seu Nome Aqui</h1>
+        <p class="subtitle">Técnico em TI | Suporte & Infraestrutura</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <p>Profissional dedicado à resolução de problemas tecnológicos, com foco em otimização de sistemas, manutenção de hardware e gestão de redes. Transformo problemas complexos em soluções eficientes para usuários e empresas.</p>
+        </section>
+
+        <section id="especialidades">
+            <h2>Minhas Especialidades</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Hardware & Periféricos</h3>
+                    <ul>
+                        <li>Montagem e Manutenção</li>
+                        <li>Diagnóstico de Falhas</li>
+                        <li>Upgrade de Componentes</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Redes & Infra</h3>
+                    <ul>
+                        <li>Configuração de Roteadores</li>
+                        <li>Cabeamento Estruturado</li>
+                        <li>Redes Wi-Fi Corporativas</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Software & Segurança</h3>
+                    <ul>
+                        <li>Instalação de S.O (Windows/Linux)</li>
+                        <li>Remoção de Malwares</li>
+                        <li>Backup e Recuperação de Dados</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencia">
+            <h2>Por que me contratar?</h2>
+            <p>Diferente de apenas "formatar computadores", eu foco na <strong>disponibilidade</strong> e <strong>segurança</strong> dos seus dados. Trabalho com ferramentas modernas de diagnóstico e suporte remoto para garantir agilidade no atendimento.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <h2>Vamos conversar?</h2>
+        <p style="margin-bottom: 1.5rem;">Estou disponível para projetos freela ou suporte mensal.</p>
+        <a href="mailto:seuemail@exemplo.com" class="btn-contact">Enviar E-mail</a>
+        <p style="margin-top: 2rem; font-size: 0.8rem; color: var(--text-gray);">© 2026 - Portfólio Técnico em TI</p>
+    </footer>
+
 </body>
 </html>
